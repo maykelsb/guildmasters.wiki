@@ -10,7 +10,7 @@
 - 4 Monk cards / Lv3 / Militar
 - 4 Bard cards / Lv3 /Neutral
 
-34 [quest cards](rules/Quest-card-overwiew) as shown:
+34 [quest cards](Quest-card-overwiew) as shown:
 - 10 Lv1 quest cards
 - 12 Lv2 quest cards
 - 12 Lv3 quest cards
