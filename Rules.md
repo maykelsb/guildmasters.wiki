@@ -2,7 +2,7 @@
 Players compete against each other to be the most renowned guild of the kingdom. To achieve that, players take turns using skills of its adventurers, training them or sending them to fulfill quests. Fulfill quests is the utmost object for players, as it is the main way to gain prestige for his guild.
 
 ## Components
-See [component list](Component list)
+See [component list](Component list).
 
 ## Setup
 1. Prepare quests: Each quest deck is separated by levels. Shuffle then and revel 3 quests from each of them, the remaining quests stays face down in its "quest deck";
