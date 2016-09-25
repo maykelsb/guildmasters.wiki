@@ -32,5 +32,5 @@ Players compete against each other to be the most renowned guild of the kingdom.
 
 18 cycle tokens, 6 of each arcane, shadowy and militar
 
-1 small board game
+1 playmat
 
