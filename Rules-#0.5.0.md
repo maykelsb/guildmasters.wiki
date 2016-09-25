@@ -13,19 +13,23 @@ Players compete against each other to be the most renowned guild of the kingdom.
 - 4 Assassin cards / Lv3 / Shadowy
 - 4 Monk cards / Lv3 / Militar
 - 4 Bard cards / Lv3 /Neutral
+
 34 mission cards as shown:
 - 10 Lv1 mission cards
 - 12 Lv2 mission cards
 - 12 Lv3 mission cards
+
 4 help cards with adventure powers and game phases
 4 help cards with extra points description
 18 recruitment tokens as shown:
 - 3 each of clerics, rogues and warriors
 - 2 each of mages, hunters and scouts
 - 1 each of necromancer, assassin and monk
+
 15 reward tokens as shown:
 - 1 each of cleric, rogue and warrior
 - 2 each of mages, hunters, scouts, necromancers, assassins and monks
+
 18 cycle tokens, 6 of each arcane, shadowy and militar
 1 small board game
 
