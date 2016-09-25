@@ -14,10 +14,10 @@ Players compete against each other to be the most renowned guild of the kingdom.
 - 4 Monk cards / Lv3 / Militar
 - 4 Bard cards / Lv3 /Neutral
 
-34 [mission cards](rules/Mission-card-overwiew) as shown:
-- 10 Lv1 mission cards
-- 12 Lv2 mission cards
-- 12 Lv3 mission cards
+34 [quest cards](rules/Quest-card-overwiew) as shown:
+- 10 Lv1 quest cards
+- 12 Lv2 quest cards
+- 12 Lv3 quest cards
 
 4 help cards with adventurer power descriptions and game phases
 
@@ -37,10 +37,10 @@ Players compete against each other to be the most renowned guild of the kingdom.
 1 playmat
 
 ## Setup
-1. Prepare missions: Each mission deck is separated by levels. Shuffle then and revel 3 missions from each of them, the remaining missions stays face down in its pile;
+1. Prepare quests: Each quest deck is separated by levels. Shuffle then and revel 3 quests from each of them, the remaining quests stays face down in its "quest deck";
 1. Shuffle adventurers: All adventurer cards are shuffled together, after the shuffle deal 2 to each player and the remaining adventurers stays face down in the "adventurer deck";
 1. Player order: Determine first player as you wish and arrange its pawns accordingly in the playmat;
 1. Recruitment tokens: Shuffle them and revel 5 of them in the tavern, the remaining stays face down in the "recruitment deck";
 
-setup
-
+## Game phases
+The game lasts until one player fulfill 2 lv3 quests.
