@@ -19,8 +19,10 @@ Players compete against each other to be the most renowned guild of the kingdom.
 - 12 Lv2 mission cards
 - 12 Lv3 mission cards
 
-4 help cards with adventure powers and game phases
+4 help cards with adventurer power descriptions and game phases
+
 4 help cards with extra points description
+
 18 recruitment tokens as shown:
 - 3 each of clerics, rogues and warriors
 - 2 each of mages, hunters and scouts
