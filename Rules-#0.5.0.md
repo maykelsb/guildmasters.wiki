@@ -2,7 +2,7 @@
 Players compete against each other to be the most renowned guild of the kingdom. To achieve that, players take turns using skills of its adventurers, training them or sending them to fulfill quests. Fulfill quests is the utmost object for players, as it is the main way to gain prestige for his guild.
 
 ## Components
-58 [adventurer cards](Adventurer-card-overview) as shown:
+58 [adventurer cards](rules/Adventurer-card-overview) as shown:
 - 8 Cleric cards / Lv1 / Arcane
 - 8 Rogue cards / Lv1 / Shadowy
 - 8 Warrior cards / Lv1 / Militar
@@ -14,7 +14,7 @@ Players compete against each other to be the most renowned guild of the kingdom.
 - 4 Monk cards / Lv3 / Militar
 - 4 Bard cards / Lv3 /Neutral
 
-34 [mission cards](Mission-card-overwiew) as shown:
+34 [mission cards](rules/Mission-card-overwiew) as shown:
 - 10 Lv1 mission cards
 - 12 Lv2 mission cards
 - 12 Lv3 mission cards
