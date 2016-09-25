@@ -57,3 +57,15 @@ To fulfill a quest, a player can use a combination of [adventurer cards](Adventu
 - Discard an adventurer and use its ability;
 - Discard two cards of the same adventurer to recruit that adventurer from the tavern;
 - Pass.
+
+## Game end
+The game ends after, at least, one player fulfill two quests of lv3. Players continue taking turns until everyone pass and, then, the final points is distributed as follow:
+- 2 prestige points of each set of cycle tokens (arcane, shadowy and militar);
+- 6 prestige points for each four different shields collected;
+- 4 prestige points for each three different shields collected;
+- 2 prestige points for each two different shields collected;
+- 3 prestige points for the greater arcane force (recruitment and reward tiles), and 1 second greater force;
+- 3 prestige points for the greater shadowy force (recruitment and reward tiles), and 1 second greater force;
+- 3 prestige points for the greater militar force (recruitment and reward tiles), and 1 second greater force.
+
+The player with most prestige points win.
