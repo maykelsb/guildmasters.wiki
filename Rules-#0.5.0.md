@@ -43,4 +43,14 @@ Players compete against each other to be the most renowned guild of the kingdom.
 1. Recruitment tokens: Shuffle them and revel 5 of them in the tavern, the remaining stays face down in the "recruitment deck";
 
 ## Game phases
-The game lasts until one player fulfill 2 lv3 quests.
+The game lasts until one player fulfill 2 lv3 quests. Until them, this two phases are repeated sequentially:
+- Draft phase: Each player receives 4 cards from the adventurer deck, choses one and pass the other to the player by his side. First time cards goes to left, then right and so on.
+- Main phase: Each player, following turn order, can perform one action and, optionally fulfill one quest. There is no order in doing so. If a player cannot do anything, he passes. This phase ends when all players had passed.
+- Game end trigger phase: Check if the game end condition was triggered.
+
+### Fulfilling quests
+Quests can be fulfilled at the beginning or at the and of a players turn, as he chooses. If the quest are successfully fulfilled (see [assassin](Adventurer-Assassin)), the player can collect all of its rewards.
+
+To fulfill a quest, a player can use a combination of [adventurer cards](Adventurer-card-overview), recruitment tokens, reward tokens and cycle tokens.
+
+### Player actions
