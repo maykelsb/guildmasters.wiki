@@ -51,6 +51,9 @@ The game lasts until one player fulfill 2 lv3 quests. Until them, this two phase
 ### Fulfilling quests
 Quests can be fulfilled at the beginning or at the and of a players turn, as he chooses. If the quest are successfully fulfilled (see [assassin](Adventurer-Assassin)), the player can collect all of its rewards.
 
-To fulfill a quest, a player can use a combination of [adventurer cards](Adventurer-card-overview), recruitment tokens, reward tokens and cycle tokens.
+To fulfill a quest, a player can use a combination of [adventurer cards](Adventurer-card-overview), recruitment tokens (once per game turn), reward tokens (once per game turn) and cycle tokens (discarded when used).
 
 ### Player actions
+- Discard an adventurer and use its ability;
+- Discard two cards of the same adventurer to recruit that adventurer from the tavern;
+- Pass.
