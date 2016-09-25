@@ -1,14 +1,14 @@
 58 [adventurer cards](Adventurer-card-overview) as shown:
-- 8 Cleric cards / Lv1 / Arcane
-- 8 Rogue cards / Lv1 / Shadowy
-- 8 Warrior cards / Lv1 / Militar
-- 6 Mage cards / Lv2 / Arcane
-- 6 Hunter cards / Lv2 / Shadowy
-- 6 Scout cards / Lv2 / Militar
-- 4 Necromancer cards / Lv3 / Arcane
-- 4 Assassin cards / Lv3 / Shadowy
-- 4 Monk cards / Lv3 / Militar
-- 4 Bard cards / Lv3 /Neutral
+- 8 [Cleric](Adventurers#cleric) cards / Lv1 / Arcane
+- 8 [Rogue](Adventurers#rogue) cards / Lv1 / Shadowy
+- 8 [Warrior](Adventurers#warrior) cards / Lv1 / Militar
+- 6 [Mage](Adventurers#mage) cards / Lv2 / Arcane
+- 6 [Hunter](Adventurers#hunter) cards / Lv2 / Shadowy
+- 6 [Scout](Adventurers#scout) cards / Lv2 / Militar
+- 4 [Necromancer](Adventurers#necromancer) cards / Lv3 / Arcane
+- 4 [Assassin](Adventurers#assassin) cards / Lv3 / Shadowy
+- 4 [Monk](Adventurers#monk) cards / Lv3 / Militar
+- 4 [Bard](Adventurers#bard) cards / Lv3 /Neutral
 
 34 [quest cards](Quest-card-overwiew) as shown:
 - 10 Lv1 quest cards
