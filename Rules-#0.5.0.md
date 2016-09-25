@@ -14,7 +14,7 @@ Players compete against each other to be the most renowned guild of the kingdom.
 - 4 Monk cards / Lv3 / Militar
 - 4 Bard cards / Lv3 /Neutral
 
-34 [mission cards](../Mission_card_overwiew) as shown:
+34 [mission cards](Mission-card-overwiew) as shown:
 - 10 Lv1 mission cards
 - 12 Lv2 mission cards
 - 12 Lv3 mission cards
