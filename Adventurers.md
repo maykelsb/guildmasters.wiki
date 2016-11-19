@@ -20,5 +20,6 @@ Icon|Name|Ability|
 <img src="https://github.com/maykelsb/guilds/blob/master/icons/classes/avt_cacador_ico.png" width="80" />|Hunter|* Ability: After a player use an adventurer ability, put that card in your hand.<br />* Ability 2: Can replace a Scout or a Rogue on quests.|
 
 ## Special classes
-### Bard
-* Ability: Add it to a quest fulfillment to earn 2 extra prestige point.
+Icon|Name|Ability|
+----|----|-------|
+<img src="https://github.com/maykelsb/guilds/blob/master/icons/classes/avt_bardo_ico.png" width="80" />|Bard|* Ability: Add it to a quest fulfillment to earn 2 extra prestige point.|
