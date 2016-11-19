@@ -13,15 +13,11 @@ Icon|Name|Ability|
 <img src="https://github.com/maykelsb/guilds/blob/master/icons/classes/avt_necro_ico.png" width="80" />|Necromancer|* Ability: Look at the top 5 cards of the adventurer discard pile and put 1 of them in your hand.<br />* Ability 2: Can replace a Mage or an Assassin on quests.|
 
 ## Shadowy classes
-### Rogue
-* Ability: Take 3 random adventurer cards from another player. Put 1 in your, discard 1 and return the other to its owner.
-
-### Assassin
-* Ability: When another player is fulfilling a quest, kill one of those adventurers. If it cannot be replaced, the quest fails.
-
-### Hunter
-* Ability: After a player use an adventurer ability, put that card in your hand.
-* Ability 2: Can replace a Scout or a Rogue on quests.
+Icon|Name|Ability|
+----|----|-------|
+<img src="https://github.com/maykelsb/guilds/blob/master/icons/classes/avt_ladina_ico.png" width="80" />|Rogue|* Ability: Take 3 random adventurer cards from another player. Put 1 in your, discard 1 and return the other to its owner.|
+<img src="https://github.com/maykelsb/guilds/blob/master/icons/classes/avt_assassino_ico.png" width="80" />|Assassin|* Ability: When another player is fulfilling a quest, kill one of those adventurers. If it cannot be replaced, the quest fails.|
+<img src="https://github.com/maykelsb/guilds/blob/master/icons/classes/avt_cacador_ico.png" width="80" />|Hunter|* Ability: After a player use an adventurer ability, put that card in your hand.<br />* Ability 2: Can replace a Scout or a Rogue on quests.|
 
 ## Special classes
 ### Bard
