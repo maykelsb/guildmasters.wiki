@@ -1,13 +1,9 @@
-## Militar classes
-### Warrior
-* Ability: Discard to deny the Rogue, Assassin or Mage ability.
+Adventurer|Name|Group|Ability|
+----------|----|-----|-------|
+<img src="https://github.com/maykelsb/guilds/blob/master/icons/classes/avt_guerreiro_ico.png" width="80" />|Warrior|Militar|* Ability: Discard to deny the Rogue, Assassin or Mage ability.|
+<img src="https://github.com/maykelsb/guilds/blob/master/icons/classes/avt_arqueiro_ico.png" width="80" />|Scout|Militar|* Ability: Look at the top 4 cards of the adventurer deck, take one of them and discard the others.|
+<img src="https://github.com/maykelsb/guilds/blob/master/icons/classes/avt_monge_ico.png" width="80" />|Monk|Militar|* Ability: Look at 3 unrevelaed mission cards. You can take 1 to fullfil at any time.<br />* Ability 2: Can replace a Warrior or a Clerig on quests.|
 
-### Scout
-* Ability: Look at the top 4 cards of the adventurer deck, take one of them and discard the others.
-
-### Monk
-* Ability: Look at 3 unrevelaed mission cards. You can take 1 to fullfil at any time.
-* Ability 2: Can replace a Warrior or a Clerig on quests.
 
 ## Arcane classes
 ### Cleric
