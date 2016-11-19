@@ -22,4 +22,4 @@ Icon|Name|Ability|
 ## Special classes
 Icon|Name|Ability|
 ----|----|-------|
-<img src="https://github.com/maykelsb/guilds/blob/master/icons/classes/avt_bardo_ico.png" width="80" />|Bard|* Ability: Add it to a quest fulfillment to earn 2 extra prestige point.|
+<img src="https://github.com/maykelsb/guilds/blob/master/icons/classes/avt_bardo_ico.png" width="70" />|Bard|* Ability: Add it to a quest fulfillment to earn 2 extra prestige point.|
