@@ -10,16 +10,16 @@ Icon|Name|Ability|
 ----|----|-------|
 <img src="https://github.com/maykelsb/guilds/blob/master/icons/classes/avt_cleriga_ico.png" width="80" />|Cleric|**Heal**: Play after you fulfill a quest. You can return 1 of the adventurers used in last quest to your hand.|
 <img src="https://github.com/maykelsb/guilds/blob/master/icons/classes/avt_mago_ico.png" width="80" />|Mage|**Transmute**: Change any number of adventurer cards from your hand with the same number of cards from another player.|
-<img src="https://github.com/maykelsb/guilds/blob/master/icons/classes/avt_necro_ico.png" width="80" />|Necromancer|**Ressurect**: Look at the top 5 cards of the adventurer discard pile and put 1 of them in your hand.<br />* Death Mage: Can replace a <img src="https://github.com/maykelsb/guilds/blob/master/icons/classes/avt_mago_ico.png" width="30" title="Mage" /> or an <img src="https://github.com/maykelsb/guilds/blob/master/icons/classes/avt_assassino_ico.png" width="30" title="Assassin" /> on quests.|
+<img src="https://github.com/maykelsb/guilds/blob/master/icons/classes/avt_necro_ico.png" width="80" />|Necromancer|**Ressurect**: Look at the top 5 cards of the adventurer discard pile and put 1 of them in your hand.<br />**Death Mage**: Can replace a <img src="https://github.com/maykelsb/guilds/blob/master/icons/classes/avt_mago_ico.png" width="30" title="Mage" /> or an <img src="https://github.com/maykelsb/guilds/blob/master/icons/classes/avt_assassino_ico.png" width="30" title="Assassin" /> on quests.|
 
 ## Shadowy classes
 Icon|Name|Ability|
 ----|----|-------|
-<img src="https://github.com/maykelsb/guilds/blob/master/icons/classes/avt_ladina_ico.png" width="80" />|Rogue|* Ability: Take 3 random adventurer cards from another player. Put 1 in your hand, discard 1 and return the other to its owner.|
-<img src="https://github.com/maykelsb/guilds/blob/master/icons/classes/avt_assassino_ico.png" width="80" />|Assassin|* Ability: When another player is fulfilling a quest, kill 1 of those adventurers. If it cannot be replaced, the quest fails.|
-<img src="https://github.com/maykelsb/guilds/blob/master/icons/classes/avt_cacador_ico.png" width="80" />|Hunter|* Ability: After a player use an adventurer ability, put that card in your hand.<br />* Ability 2: Can replace a <img src="https://github.com/maykelsb/guilds/blob/master/icons/classes/avt_arqueiro_ico.png" width="30" title="Scout" /> or a <img src="https://github.com/maykelsb/guilds/blob/master/icons/classes/avt_ladina_ico.png" width="30" title="Rogue" /> on quests.|
+<img src="https://github.com/maykelsb/guilds/blob/master/icons/classes/avt_ladina_ico.png" width="80" />|Rogue|**Pickpocket**: Take 3 random adventurer cards from another player. Put 1 in your hand, discard 1 and return the other to its owner.|
+<img src="https://github.com/maykelsb/guilds/blob/master/icons/classes/avt_assassino_ico.png" width="80" />|Assassin|**Behead**: When another player is fulfilling a quest, kill 1 of those adventurers. If it cannot be replaced, the quest fails.|
+<img src="https://github.com/maykelsb/guilds/blob/master/icons/classes/avt_cacador_ico.png" width="80" />|Hunter|**Ambush**: After a player use an adventurer ability, put that card in your hand.<br />**Shadow Walker**: Can replace a <img src="https://github.com/maykelsb/guilds/blob/master/icons/classes/avt_arqueiro_ico.png" width="30" title="Scout" /> or a <img src="https://github.com/maykelsb/guilds/blob/master/icons/classes/avt_ladina_ico.png" width="30" title="Rogue" /> on quests.|
 
 ## Special classes
 Icon|Name|Ability|
 ----|----|-------|
-<img src="https://github.com/maykelsb/guilds/blob/master/icons/classes/avt_bardo_ico.png" width="70" />|Bard|* Ability: Add it to a quest fulfillment to earn 2 extra prestige point.|
+<img src="https://github.com/maykelsb/guilds/blob/master/icons/classes/avt_bardo_ico.png" width="70" />|Bard|**Glorius quest**: Add it to a quest fulfillment to earn 2 extra prestige point.|
