@@ -1,9 +1,9 @@
 ## Militar classes
 Icon|Name|Ability|
 ----|----|-------|
-<img src="https://github.com/maykelsb/guilds/blob/master/icons/classes/avt_guerreiro_ico.png" width="80" />|Warrior|* Ability: Discard to deny the <img src="https://github.com/maykelsb/guilds/blob/master/icons/classes/avt_ladina_ico.png" width="30" title="Rogue" />, <img src="https://github.com/maykelsb/guilds/blob/master/icons/classes/avt_assassino_ico.png" width="30" title="Assassin" /> or <img src="https://github.com/maykelsb/guilds/blob/master/icons/classes/avt_mago_ico.png" width="30" title="Mage" /> ability.|
-<img src="https://github.com/maykelsb/guilds/blob/master/icons/classes/avt_arqueiro_ico.png" width="80" />|Scout|* Ability: Look at the top 4 cards of the adventurer deck, take one of them and discard the others.|
-<img src="https://github.com/maykelsb/guilds/blob/master/icons/classes/avt_monge_ico.png" width="80" />|Monk|* Ability: Look at 3 unrevelaed mission cards. You can take 1 to fullfil at any time.<br />* Ability 2: Can replace a <img src="https://github.com/maykelsb/guilds/blob/master/icons/classes/avt_guerreiro_ico.png" width="30" title="Warrior" /> or a <img src="https://github.com/maykelsb/guilds/blob/master/icons/classes/avt_cleriga_ico.png" width="30" title="Cleric" /> on quests.|
+<img src="https://github.com/maykelsb/guilds/blob/master/icons/classes/avt_guerreiro_ico.png" width="80" />|Warrior|* Protect: Discard to deny the <img src="https://github.com/maykelsb/guilds/blob/master/icons/classes/avt_ladina_ico.png" width="30" title="Rogue" />, <img src="https://github.com/maykelsb/guilds/blob/master/icons/classes/avt_assassino_ico.png" width="30" title="Assassin" /> or <img src="https://github.com/maykelsb/guilds/blob/master/icons/classes/avt_mago_ico.png" width="30" title="Mage" /> ability.|
+<img src="https://github.com/maykelsb/guilds/blob/master/icons/classes/avt_arqueiro_ico.png" width="80" />|Scout|* Scout: Look at the top 4 cards of the adventurer deck, take one of them and discard the others.|
+<img src="https://github.com/maykelsb/guilds/blob/master/icons/classes/avt_monge_ico.png" width="80" />|Monk|* Ajna: Look at 3 unrevelaed mission cards. You can take 1 to fullfil at any time.<br />* Sacred Warrior: Can replace a <img src="https://github.com/maykelsb/guilds/blob/master/icons/classes/avt_guerreiro_ico.png" width="30" title="Warrior" /> or a <img src="https://github.com/maykelsb/guilds/blob/master/icons/classes/avt_cleriga_ico.png" width="30" title="Cleric" /> on quests.|
 
 ## Arcane classes
 Icon|Name|Ability|
