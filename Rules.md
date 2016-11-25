@@ -30,9 +30,9 @@ To fulfill a quest, a player can use a combination of [adventurer cards](Adventu
 
 ### After pass
 Some important things:
-- You cannot be targeted by an ability;
-- Every time your turn come around you can draw an adventurer card;
-- You cannot activate any ability, recruit or fulfil quests.
+* You cannot be targeted by an ability;
+* Every time your turn come around you can draw an adventurer card;
+* You cannot activate any ability, recruit or fulfil quests.
 
 ### After everyone pass
 If the game end trigger was not activated, do the following:
