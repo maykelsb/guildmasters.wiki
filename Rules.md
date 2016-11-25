@@ -35,11 +35,13 @@ Some important things:
 * You cannot activate any ability, recruit or fulfil quests.
 
 ### After everyone pass
-If the game end trigger was not activated, do the following:
+If the game end trigger WAS NOT activated, do the following:
+
 1. Arange player order: players with less points go first;
 1. Turn up all your recruits;
 1. Start a new draft phase.
-If the game end trigger was activated, go to the Game end.
+
+If the game end trigger WAS activated, go to the Game end.
 
 ## Game end
 The game ends after, at least, one player fulfill two quests of lv3. Players continue taking turns until everyone pass and, then, the final points is distributed as follow:
