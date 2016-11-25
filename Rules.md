@@ -25,12 +25,14 @@ To fulfill a quest, a player can use a combination of [adventurer cards](Adventu
 
 ### Player actions
 1. **Activate ability**: Discard an adventurer card to activate its ability. *Note*: Some adventurers can be activated outside your turn;
-1. **Recruit**: Discard two cards of the same adventurer to recruit that same adventurer from the tavern;
-1. Pass;
+1. **Recruit**: Discard two cards of the same adventurer to recruit that same adventurer from the tavern, while available;
+1. **Pass**;
 
-
-
-
+### After pass
+Some important things:
+- You cannot be targeted by an ability;
+- Every time your turn come around you can draw an adventurer card;
+- You cannot activate any ability, recruit or fulfil quests.
 
 ## Game end
 The game ends after, at least, one player fulfill two quests of lv3. Players continue taking turns until everyone pass and, then, the final points is distributed as follow:
