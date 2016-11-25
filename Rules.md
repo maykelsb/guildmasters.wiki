@@ -10,6 +10,7 @@ See [component list](Component list).
 1. **Player order**: Determine first player as you wish and arrange its pawns accordingly in the "turn order" area;
 1. **Recruits**: Arrange them as instructed in the tavern, the remaining goes to the "reward adventurers" area;
 1. **Time counters and Time dices**: Put them in a pile aside, you will use them later when a player fullfil a quest;
+1. **Influence tokens**: Put them aside in a different pile. Players will be awarded with them when sending Bards to quests.
 
 ## Game phases
 The game lasts until one player fulfill 2 lv3 quests. Until them, this two phases are repeated sequentially:
