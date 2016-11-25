@@ -24,9 +24,13 @@ Quests can be fulfilled at the beginning or at the and of a players turn, as he 
 To fulfill a quest, a player can use a combination of [adventurer cards](Adventurer-card-overview), recruitment tokens (once per game turn), reward tokens (once per game turn) and cycle tokens (discarded when used).
 
 ### Player actions
-- Discard an adventurer and use its ability;
-- Discard two cards of the same adventurer to recruit that adventurer from the tavern;
-- Pass.
+1. **Activate ability**: Discard an adventurer card to activate its ability. *Note*: Some adventurers can be activated outside your turn;
+1. **Recruit**: Discard two cards of the same adventurer to recruit that same adventurer from the tavern;
+1. Pass;
+
+
+
+
 
 ## Game end
 The game ends after, at least, one player fulfill two quests of lv3. Players continue taking turns until everyone pass and, then, the final points is distributed as follow:
