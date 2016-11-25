@@ -13,7 +13,7 @@ See [component list](Component list).
 1. **Influence tokens**: Put them aside in a different pile. Players will be awarded with them when sending Bards to quests.
 
 ## Game phases
-The game lasts until one player fulfill 3 lv3 quests. Until them, this phases are repeated sequentially:
+The game lasts until one player fulfill 3 lv3 quests. Until them, the following phases are repeated sequentially:
 - **Draft phase**: Each player receives 4 cards from the adventurer deck, choses one and pass the other to the player by his side. First time cards goes to left, then right and so on.
 - **Main phase**: Each player, following turn order, can perform one action and, optionally fulfill one quest. There is no order in doing so. If a player cannot do anything, he passes. This phase ends when all BUT one player has passed. This restriction does not applies in a two player game.
 - **Game end trigger phase**: Check if the game end condition was triggered.
