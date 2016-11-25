@@ -6,7 +6,7 @@ See [component list](Component list).
 
 ## Setup
 1. Prepare quests: Each quest deck is separated by levels. Shuffle then and revel 3 quests from each of them, the remaining quests stays face down in its "quest deck";
-1. Shuffle adventurers: All adventurer cards are shuffled together, after the shuffle deal 2 to each player and the remaining adventurers stays face down in the "adventurer deck";
+1. Shuffle and deal adventurers: All adventurer cards are shuffled together, after the shuffle deal 2 to each player and the remaining adventurers stays face down in the "adventurer deck";
 1. Player order: Determine first player as you wish and arrange its pawns accordingly in the playmat;
 1. Recruitment tokens: Shuffle them and revel 5 of them in the tavern, the remaining stays face down in the "recruitment deck";
 
