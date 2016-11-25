@@ -16,7 +16,7 @@ See [component list](Component list).
 The game lasts until one player fulfill 3 lv3 quests. Until them, this phases are repeated sequentially:
 - **Draft phase**: Each player receives 4 cards from the adventurer deck, choses one and pass the other to the player by his side. First time cards goes to left, then right and so on.
 - **Main phase**: Each player, following turn order, can perform one action and, optionally fulfill one quest. There is no order in doing so. If a player cannot do anything, he passes. This phase ends when all BUT one player has passed. This restriction does not applies in a two player game.
-- Game end trigger phase: Check if the game end condition was triggered.
+- **Game end trigger phase**: Check if the game end condition was triggered.
 
 ### Fulfilling quests
 Quests can be fulfilled at the beginning or at the and of a players turn, as he chooses. If the quest are successfully fulfilled (see [assassin](Adventurers#assassin)), the player can collect all of its rewards.
