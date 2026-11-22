@@ -25,16 +25,11 @@ O tabuleiro da guilda representa a Guilda que o jogador está gerenciando. Ela p
 - **Salão das Sagas:** Aqui são expostos os **títulos** conquistados pela Guilda.
 - **Forja:** Local de fundição de artefatos. Habilita ações: **Comprar projeto** e **Forjar artefato**.
 
-Demais instalações podem ser adquiridas para a sua Guildas, ou fornecidas por regras de assimetria. Para uma referência completa veja a seção **Infraestrutura**.
-
-
-
-
+Demais instalações podem ser adquiridas para a sua Guildas, ou fornecidas por regras de assimetria. Para a lista completa veja a seção **Infraestrutura**.
 
 #### Trilhas e indicadores
 
-- **Afinidade:** Indica o progresso da Guilda em cada um dos círculos de Afinidade.
-- **[Nome da trilha ou indicador]:** Registra [informação acompanhada durante a partida].
+- **Afinidade:** Indica o progresso da Guilda em cada um dos círculos de **Afinidade**. **Militar**, **Arcano** e **Sombrio.
 
 ### 2.2. Cartas de Personagem
 
