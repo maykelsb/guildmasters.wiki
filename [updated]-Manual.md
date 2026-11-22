@@ -71,9 +71,9 @@ Membros são um subtipo de Recrutas, e, portanto, mecanicamente iguais a eles, s
 > **Contagem de componentes:**
 > - 6x Guerreiro, Patrulheiro, Ladino, Assassino, Mago e Clériga - 36x cartas;
 > - 4x Monge, Caçador, Necromante - 24x cartas;
-> - **Total de Recrutas:* 60x cartas;
+> - **Total de Recrutas:** 60x cartas;
 > - 6x Membros (1x por Guilda) - 6x cartas;
-> - **Total de Membros:* 6x cartas.
+> - **Total de Membros:** 6x cartas.
 
 ### 2.3. Cartas de Missão
 
