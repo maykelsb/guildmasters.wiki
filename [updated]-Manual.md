@@ -29,7 +29,7 @@ Demais instalações podem ser adquiridas para a sua Guildas, ou fornecidas por 
 
 #### Trilhas e indicadores
 
-- **Afinidade:** Indica o progresso da Guilda em cada um dos círculos de **Afinidade**. **Militar**, **Arcano** e **Sombrio.
+- **Afinidade:** Indica o progresso da Guilda em cada um dos círculos de **Afinidade**. **Militar**, **Arcano** e **Sombrio**.
 
 ### 2.2. Cartas de Personagem
 
