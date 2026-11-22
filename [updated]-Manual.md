@@ -62,7 +62,7 @@ Cada carta apresenta:
 > **Contagem de componentes:**
 > - 8x Guerreiro, Patrulheiro, Ladino, Assassino, Mago e Clériga - 48 cartas;
 > - 6x Monge, Caçador, Necromante e Bardo - 24 cartas.
-> - **Total:** 72x Heróis.
+> - **Total:** 72x cartas de Heróis.
 
 
 
