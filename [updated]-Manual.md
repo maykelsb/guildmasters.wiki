@@ -14,13 +14,22 @@ Guildmasters utiliza cartas, tabuleiros e marcadores para representar os integra
 
 ### 2.1. Tabuleiro da Guilda
 
-Cada jogador possui um tabuleiro que representa sua Guilda e organiza os elementos sob seu controle.
+O tabuleiro da guilda representa a Guilda que o jogador está gerenciando. Ela possui áreas especiais e trilhas que serão discutidas à seguir. O tabuleiro da guilda provê espaço pra instalação de novas instalações, garantindo capacidades adicionais àa guilda, geralmente aumentando o repertório de ações disponíveis para o Guildmaster.
 
-#### Áreas da Guilda
+#### Instalações da Guilda
 
-- **[Nome da área]:** Espaço destinado a [função principal da área].
-- **Enfermaria:** Área destinada a [descrever quais personagens são colocados aqui, sem antecipar as regras de recuperação].
-- **[Nome de outra área]:** Espaço onde são mantidos [componentes ou informações].
+- **Quartel:** Espaço onde são mantidos os **recrutas** da guilda aptos a serem enviados em **contratos**;
+- **Em missão:** Área destinada à alocação dos recrutas que foram enviados em um contrato;
+- **Enfermaria:** Quando os recrutas retornam dos contratos em que foram alocados, é para cá que eles retornam;
+- **Ambição:** Regras especiais de assimetria da Guilda, e os benefícios habilitados quando a condição é atendida;
+- **Salão das Sagas:** Aqui são expostos os **títulos** conquistados pela Guilda.
+- **Forja:** Local de fundição de artefatos. Habilita ações: **Comprar projeto** e **Forjar artefato**.
+
+Demais instalações podem ser adquiridas para a sua Guildas, ou fornecidas por regras de assimetria. Para uma referência completa veja a seção **Infraestrutura**.
+
+
+
+
 
 #### Trilhas e indicadores
 
