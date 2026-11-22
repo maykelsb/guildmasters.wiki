@@ -1,0 +1,3 @@
+## 1. Visão Geral
+
+Em **Guildmasters**, você é um obstinado mestre de guilda de aventureiros em busca de tornar sua guilda a mais famosa e prestigiosa do reino. Para alcançar seu objetivo, você deve recrutar aventureiros, escolher o que evoluir em sua guilda, e manter o reino protegido cumprindo contratos, derrotando masmorras e derrotando ameaças globais. Sua guilda também é um recurso importante, então não esqueça de melhorá-la de forma a se adequar à sua forma de jogar. A guilda com a maior quantidade de **Pontos de Renome (PR)** será a vencedor e reconhecida pelo monarca com a maior guilda de todas.
