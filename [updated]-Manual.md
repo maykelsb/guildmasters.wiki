@@ -44,7 +44,7 @@ Os Heróis estão organizados em Círculos de afinidade. São eles:
 - **Heróis Militares:** Guerreiro, Patrulheiro e Monge;
 - **Heróis Arcanos:** Mago, Clériga e Necromante;
 - **Heróis Sombrios:** Ladina, Assassino e Caçador;
-- **Heróis sem afiliação:** Bardo.
+- **Heróis sem filiação:** Bardo.
 
 
 #### Heróis
