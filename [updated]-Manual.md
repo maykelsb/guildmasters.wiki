@@ -32,8 +32,9 @@ O tabuleiro da guilda representa a Guilda que o jogador está gerenciando. Ela p
 - **Identificação:** Brasão e nome da Guilda.
 - **Trilha de Afinidade:** Indica o progresso da Guilda em cada um dos círculos de **Afinidade**. **Militar**, **Arcano** e **Sombrio**.
 
-> **Contagem de componentes:** 6x mini tabuleiro de Guilda.
-
+> **Contagem de componentes:**
+> - 6x mini tabuleiro de Guilda;
+> - 18x marcadores de afinidade (3x por Guilda).
 
 ### 2.2. Cartas de Aventureiros
 
