@@ -42,15 +42,14 @@ Os aventureiros representam os principais recursos do jogo. É com eles que voc�
 
 #### Heróis
 
-Os Heróis possuem características e símbolos utilizados para atender aos requisitos das Missões.
+Os Heróis são recursos voláteis, mais versáteis. Além de habilidades especiais, eles possuem símbolos que, ao mesmo tempo, identificam a que circulo pertencem e onde são necessários.
 
 Cada carta apresenta:
-
-- **Nome:** Identifica o personagem.
-- **Círculo:** Indica sua especialidade.
-- **Símbolos:** Representam suas capacidades.
-- **Habilidade:** Descreve seu efeito especial, quando existente.
-- **[Outros elementos]:** [Descrever apenas atributos presentes na carta final].
+- **Emblema:** Identifica a classe do personagem.
+- **Ilustração:** Ilustração temática do Herói;
+- **Classe:** Nome da classe do Herói;
+- **Círculo:** Círculo ao qual o Herói está relacionado.
+- **Habilidade:** Descreve o efeito especial daquele Herói, a caixa de texto dá mais detalhes sobre o funcionamento da habilidade;
 
 #### Recrutas / Aventureiros
 
