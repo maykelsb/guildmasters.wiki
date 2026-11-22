@@ -33,7 +33,7 @@ Demais instalações podem ser adquiridas para a sua Guildas, ou fornecidas por 
 - **Identificação:** Brasão e nome da Guilda.
 - **Trilha de Afinidade:** Indica o progresso da Guilda em cada um dos círculos de **Afinidade**. **Militar**, **Arcano** e **Sombrio**.
 
-> **Contagem de componentes:** Tabuleiro da Guilda 6x.
+> **Contagem de componentes:** 6x mini tabuleiro de Guilda.
 
 
 ### 2.2. Cartas de Personagem
