@@ -60,16 +60,11 @@ Cada carta apresenta:
 - **Habilidade:** Descreve o efeito especial daquele Herói, a caixa de texto dá mais detalhes sobre o funcionamento da habilidade;
 
 > **Contagem de componentes:**
-> - 8x Guerreiro, Patrulheiro, Ladino, Assassino, Mago e Clériga - 48 cartas;
-> - 6x Monge, Caçador, Necromante e Bardo - 24 cartas.
+> - 8x Guerreiro, Patrulheiro, Ladino, Assassino, Mago e Clériga - 48x cartas;
+> - 6x Monge, Caçador, Necromante e Bardo - 24x cartas;
 > - **Total:** 72x cartas de Heróis.
 
-
-
-
-
-
-#### Recrutas / Aventureiros
+#### Recrutas
 
 Os Recrutas ou Aventureiros representam personagens disponíveis para executar determinadas atividades da Guilda. **[Confirmar a nomenclatura oficial e se são categorias distintas.]**
 
