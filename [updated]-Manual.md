@@ -40,16 +40,34 @@ Demais instalações podem ser adquiridas para a sua Guildas, ou fornecidas por 
 
 Os aventureiros representam os principais recursos do jogo. É com eles que você irá vencer contratos e expulsar ameaças globais. Eles podem ser dos seguintes tipos: **Herói**, **Recruta** e **Membro**.
 
+Os Heróis estão organizados em Círculos de afinidade. São eles:
+- **Heróis Militares:** Guerreiro, Patrulheiro e Monge;
+- **Heróis Arcanos:** Mago, Clériga e Necromante;
+- **Heróis Sombrios:** Ladina, Assassino e Caçador;
+- **Heróis sem afiliação:** Bardo.
+
+
 #### Heróis
 
 Os Heróis são recursos voláteis, mais versáteis. Além de habilidades especiais, eles possuem símbolos que, ao mesmo tempo, identificam a que circulo pertencem e onde são necessários.
 
 Cada carta apresenta:
-- **Emblema:** Identifica a classe do personagem.
+- **Emblema primário:** Identifica a classe do personagem;
+- **Emblemas secundários:** Os Heróis mais fortes possuem emblemas adicionais representando outras capacidades em que ele é proficiente; Um Monge, por exemplo, pode ser usando tanto como um Monge, Guerreiro ou Clériga ao ser enviado para um Contrato;
 - **Ilustração:** Ilustração temática do Herói;
 - **Classe:** Nome da classe do Herói;
 - **Círculo:** Círculo ao qual o Herói está relacionado.
 - **Habilidade:** Descreve o efeito especial daquele Herói, a caixa de texto dá mais detalhes sobre o funcionamento da habilidade;
+
+> **Contagem de componentes:**
+> - 8x Guerreiro, Patrulheiro, Ladino, Assassino, Mago e Clériga - 48 cartas;
+> - 6x Monge, Caçador, Necromante e Bardo - 24 cartas.
+> - **Total:** 72x Heróis.
+
+
+
+
+
 
 #### Recrutas / Aventureiros
 
