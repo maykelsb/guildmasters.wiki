@@ -34,7 +34,7 @@ O tabuleiro da guilda representa a Guilda que o jogador está gerenciando. Ela p
 
 > **Contagem de componentes:**
 > - 6x mini tabuleiro de Guilda;
-> - 18x marcadores de afinidade (3x por Guilda).
+> - 12x marcadores de afinidade (3x por jogador).
 
 ### 2.2. Cartas de Aventureiros
 
