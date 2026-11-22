@@ -6,7 +6,7 @@
 > **Estado do documento:** estrutura editorial em desenvolvimento. Os textos abaixo ilustram o tom de redação e **não confirmam** regras ainda em teste. Campos entre colchetes precisam ser preenchidos ou validados.
 
 ## 1. Visão Geral
-[text](url)
+[Visão geral](https://github.com/maykelsb/guildmasters/wiki/guildmasters.manual.visao.geral)
 
 ## 2. Componentes
 
