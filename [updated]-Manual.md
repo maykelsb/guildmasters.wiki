@@ -30,7 +30,7 @@ O tabuleiro da guilda representa a Guilda que o jogador está gerenciando. Ela p
 #### Trilhas e indicadores
 
 - **Identificação:** Brasão e nome da Guilda.
-- **Trilha de Afinidade:** Indica o progresso da Guilda em cada um dos círculos de **Afinidade**. **Militar**, **Arcano** e **Sombrio**.
+- **Trilha de Afinidade:** Indica o progresso da Guilda em cada um dos círculos de **Afinidade**: **Militar**, **Arcano** e **Sombrio**.
 
 > **Contagem de componentes:**
 > - 6x mini tabuleiro de Guilda;
