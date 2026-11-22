@@ -36,9 +36,9 @@ Demais instalações podem ser adquiridas para a sua Guildas, ou fornecidas por 
 > **Contagem de componentes:** 6x mini tabuleiro de Guilda.
 
 
-### 2.2. Cartas de Personagem
+### 2.2. Cartas de Aventureiros
 
-As cartas representam os personagens que podem integrar ou prestar serviços às Guildas.
+Os aventureiros representam os principais recursos do jogo. É com eles que você irá vencer contratos e expulsar ameaças globais. Eles podem ser dos seguintes tipos: **Herói**, **Recruta** e **Membro**.
 
 #### Heróis
 
