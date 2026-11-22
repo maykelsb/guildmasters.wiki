@@ -1,0 +1,169 @@
+
+# Guildmasters
+
+## Manual de Regras
+
+> **Estado do documento:** estrutura editorial em desenvolvimento. Os textos abaixo ilustram o tom de redação e **não confirmam** regras ainda em teste. Campos entre colchetes precisam ser preenchidos ou validados.
+
+## 1. Visão Geral
+
+Em **Guildmasters**, você lidera uma Guilda de aventureiros, recruta Heróis e completa Missões para conquistar **Pontos de Renome (PR)**.
+
+## 2. Componentes
+
+Guildmasters utiliza cartas, tabuleiros e marcadores para representar os integrantes das Guildas, suas atividades e o progresso dos jogadores.
+
+### 2.1. Tabuleiro da Guilda
+
+Cada jogador possui um tabuleiro que representa sua Guilda e organiza os elementos sob seu controle.
+
+#### Áreas da Guilda
+
+- **[Nome da área]:** Espaço destinado a [função principal da área].
+- **Enfermaria:** Área destinada a [descrever quais personagens são colocados aqui, sem antecipar as regras de recuperação].
+- **[Nome de outra área]:** Espaço onde são mantidos [componentes ou informações].
+
+#### Trilhas e indicadores
+
+- **Afinidade:** Indica o progresso da Guilda em cada um dos círculos de Afinidade.
+- **[Nome da trilha ou indicador]:** Registra [informação acompanhada durante a partida].
+
+### 2.2. Cartas de Personagem
+
+As cartas representam os personagens que podem integrar ou prestar serviços às Guildas.
+
+#### Heróis
+
+Os Heróis possuem características e símbolos utilizados para atender aos requisitos das Missões.
+
+Cada carta apresenta:
+
+- **Nome:** Identifica o personagem.
+- **Círculo:** Indica sua especialidade.
+- **Símbolos:** Representam suas capacidades.
+- **Habilidade:** Descreve seu efeito especial, quando existente.
+- **[Outros elementos]:** [Descrever apenas atributos presentes na carta final].
+
+#### Recrutas / Aventureiros
+
+Os Recrutas ou Aventureiros representam personagens disponíveis para executar determinadas atividades da Guilda. **[Confirmar a nomenclatura oficial e se são categorias distintas.]**
+
+Cada carta apresenta:
+
+- **Nome:** Identifica o personagem.
+- **Círculo:** Indica sua especialidade, quando aplicável.
+- **[Outro atributo]:** [Sua função].
+
+#### [Outros tipos de personagem, se houver]
+
+[Apresente a identidade e somente os elementos visuais específicos desse tipo de carta.]
+
+### 2.3. Cartas de Missão
+
+As Missões representam contratos que as Guildas podem completar para receber recompensas.
+
+Cada carta apresenta:
+
+- **Nome:** Identifica a Missão.
+- **Requisitos:** Indicam os símbolos ou condições necessários para completá-la.
+- **Recompensa:** Indica os benefícios recebidos.
+- **[Outros elementos]:** [Sua função].
+
+### 2.4. Dungeons e cartas de exploração
+
+As Dungeons representam locais de exploração com condições e recompensas próprias.
+
+Cada carta ou elemento de Dungeon apresenta:
+
+- **Nome:** Identifica a Dungeon, quando aplicável.
+- **[Indicadores]:** [Sua função].
+- **[Recompensas]:** [Sua função].
+
+**[Confirmar a separação entre componentes de Dungeon e cartas do baralho Fate, caso ambos estejam presentes na versão do manual.]**
+
+### 2.5. Infraestruturas
+
+As Infraestruturas representam instalações que oferecem benefícios às Guildas.
+
+Cada peça identifica a instalação e apresenta as condições e os efeitos de sua utilização.
+
+### 2.6. Eventos e Ameaças Globais
+
+As cartas de Eventos e de Ameaças Globais apresentam situações que alteram as condições da partida. **[Se forem incluídas na versão publicada, detalhar seus elementos visuais.]**
+
+### 2.7. Marcadores e outros componentes
+
+- **Marcadores:** Registram progresso, posse ou outras informações durante a partida.
+- **[Outros componentes]:** [Descreva brevemente a função de cada grupo].
+
+## 3. Preparação da Partida
+
+Coloque as Missões disponíveis no tabuleiro, prepare a Taverna e distribua os componentes iniciais de cada Guilda.
+
+## 4. Objetivo e Fim de Jogo
+
+Conquiste Pontos de Renome ao longo da partida; ao final, a Guilda com mais PR será a vencedora. **[Validar gatilho de encerramento e critérios de desempate.]**
+
+## 5. Estrutura da Rodada
+
+Cada rodada segue uma sequência de etapas em que os jogadores recrutam Heróis, administram suas Guildas e realizam ações. **[Inserir a ordem exata das etapas.]**
+
+## 6. Ações dos Jogadores
+
+### 6.1. Recrutar Heróis
+
+Escolha os Heróis disponíveis conforme as regras de recrutamento e adicione-os à sua mão.
+
+### 6.2. Completar Missões
+
+Jogue os Heróis necessários para atender aos requisitos de uma Missão e receba as recompensas indicadas.
+
+### 6.3. Explorar Dungeons
+
+Envie personagens para explorar uma Dungeon e avance em busca de recompensas. **[Confirmar quais personagens podem explorar e o custo da ação.]**
+
+### 6.4. Utilizar Infraestruturas
+
+Ative suas instalações para obter efeitos que ampliam as possibilidades da Guilda.
+
+## 7. Sistemas Complementares
+
+### 7.1. Afinidade
+
+Avance na trilha de Afinidade correspondente para desbloquear benefícios para sua Guilda.
+
+### 7.2. Ambições
+
+Cumpra as condições de suas Ambições para conquistar Pontos de Renome adicionais.
+
+### 7.3. Habilidades das Guildas
+
+Utilize a habilidade exclusiva de sua Guilda respeitando as condições e os limites indicados. **[Confirmar o nome oficial deste sistema.]**
+
+### 7.4. Eventos e Ameaças Globais
+
+Resolva os efeitos dos Eventos e das Ameaças Globais conforme as condições de cada carta. **[Módulos ainda em desenvolvimento; incluir apenas se presentes na versão publicada.]**
+
+## 8. Encerramento e Pontuação
+
+Ao terminar a partida, some os Pontos de Renome conquistados e aplique os bônus de pontuação final. **[Detalhar condições de fim, pontuação e desempates após validação.]**
+
+## 9. Esclarecimentos e Casos Especiais
+
+Quando dois efeitos entrarem em conflito, aplique a regra de prioridade estabelecida nesta seção. **[Definir a ordem de precedência antes de publicar.]**
+
+## 10. Referência Rápida
+
+Consulte o resumo das etapas da rodada, das ações disponíveis e dos principais símbolos durante a partida.
+
+---
+
+## Notas editoriais (remover da versão para jogadores)
+
+- **Tom:** instrutivo, direto e acessível, sem floreios temáticos excessivos.
+- **Voz:** use o imperativo para instruções e o presente do indicativo para efeitos e condições; mantenha a segunda pessoa implícita.
+- **Terminologia:** use os mesmos nomes para ações, componentes e recursos; **PR** significa **Pontos de Renome**.
+- **Componentes versus regras:** na seção 2, identifique elementos, áreas e informações impressas; explique procedimentos, custos, momentos de uso e consequências nas seções seguintes.
+- **Exemplos:** quando necessário, use `> **Exemplo:** ...` logo após a regra correspondente.
+- **Formatação:** use títulos `#`, `##` e `###`; destaque restrições com **negrito**; evite subdivisões excessivas.
+- **Validação:** textos demonstrativos e trechos entre colchetes devem ser revisados antes da publicação; não transformá-los automaticamente em regras homologadas.
