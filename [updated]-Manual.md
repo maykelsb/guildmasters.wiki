@@ -75,9 +75,9 @@ Membros são um subtipo de Recrutas, e, portanto, mecanicamente iguais a eles, s
 > - 6x Membros (1x por Guilda) - 6x cartas;
 > - **Total de Membros:** 6x cartas.
 
-### 2.3. Cartas de Missão
+### 2.3. Cartas de Contratos
 
-As Missões representam contratos que as Guildas podem completar para receber recompensas.
+Os Contratos são cartas que representam os trabalhos que as Guildas podem cumprir por todo o Reino. Os contratos estão divididos entre os Ranks I, II e III. Sua dificuldade é incremental, mas em contrapartida oferecerem mais recompensas ao cumprir um contrato de Rank superior.
 
 Cada carta apresenta:
 
