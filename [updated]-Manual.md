@@ -77,7 +77,7 @@ Membros são um subtipo de Recrutas, e, portanto, mecanicamente iguais a eles, s
 
 ### 2.3. Cartas de Contratos
 
-Os Contratos são cartas que representam os trabalhos que as Guildas podem cumprir por todo o Reino. Os contratos estão divididos entre os Ranks I, II e III. Sua dificuldade é incremental, mas em contrapartida oferecerem mais recompensas ao cumprir um contrato de Rank superior.
+Os Contratos são cartas que representam os pedidos de ajuda vindos de todo o Reino. Eles estão divididos entre os Ranks I, II e III, com dificuldade incremental. Contratos de ranks superiores oferecem recompensas melhores.
 
 Cada carta apresenta:
 
