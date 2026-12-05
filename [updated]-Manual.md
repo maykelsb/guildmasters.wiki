@@ -15,7 +15,7 @@ Guildmasters utiliza cartas, tabuleiros e marcadores para representar os integra
 
 📑[Tabuleiro da Guilda](https://github.com/maykelsb/guildmasters/wiki/2.1.componentes.tabuleiro%E2%80%90da%E2%80%90guilda)
 
-📑[Cartas de Aventureiros](https://github.com/maykelsb/guildmasters/wiki/componentes.cartas%E2%80%90de%E2%80%90aventureiros)
+📑[Cartas de Aventureiros](https://github.com/maykelsb/guildmasters/wiki/2.2.componentes.cartas%E2%80%90de%E2%80%90aventureiros)
 
 📑[Cartas de Contratos](https://github.com/maykelsb/guildmasters/wiki/componentes.cartas%E2%80%90de%E2%80%90contratos)
 
