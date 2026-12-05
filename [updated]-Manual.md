@@ -13,13 +13,13 @@ Em **Guildmasters**, você é um obstinado mestre de guilda de aventureiros em b
 
 Guildmasters utiliza cartas, tabuleiros e marcadores para representar os integrantes das Guildas, suas atividades e o progresso dos jogadores.
 
-📑[Tabuleiro da Guilda](https://github.com/maykelsb/guildmasters/wiki/2.1.componentes.tabuleiro%E2%80%90da%E2%80%90guilda)
+📑[Tabuleiro da Guilda](https://github.com/maykelsb/guildmasters/wiki/2.1.comps.tabuleiro%E2%80%90da%E2%80%90guilda)
 
-📑[Cartas de Aventureiros](https://github.com/maykelsb/guildmasters/wiki/2.2.componentes.cartas%E2%80%90de%E2%80%90aventureiros)
+📑[Cartas de Aventureiros](https://github.com/maykelsb/guildmasters/wiki/2.2.comps.cartas%E2%80%90de%E2%80%90aventureiros)
 
-📑[Cartas de Contratos](https://github.com/maykelsb/guildmasters/wiki/componentes.cartas%E2%80%90de%E2%80%90contratos)
+📑[Cartas de Contratos](https://github.com/maykelsb/guildmasters/wiki/2.3.comps.cartas%E2%80%90de%E2%80%90contratos)
 
-📑[Cartas de Masmorras](https://github.com/maykelsb/guildmasters/wiki/2.4.componentes.masmorras)
+📑[Cartas de Masmorras](https://github.com/maykelsb/guildmasters/wiki/2.4.comps.masmorras)
 
 
 ### 2.5. Infraestruturas
