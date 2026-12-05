@@ -14,6 +14,7 @@ Em **Guildmasters**, você é um obstinado mestre de guilda de aventureiros em b
 Guildmasters utiliza cartas, tabuleiros e marcadores para representar os integrantes das Guildas, suas atividades e o progresso dos jogadores.
 
 📑[Tabuleiro da Guilda](https://github.com/maykelsb/guildmasters/wiki/tabuleiro.guilda)
+
 📑[Cartas de Aventureiros](https://github.com/maykelsb/guildmasters/wiki/componente.cartas%E2%80%90de%E2%80%90aventureiros)
 
 
