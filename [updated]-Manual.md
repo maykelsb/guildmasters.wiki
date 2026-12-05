@@ -15,20 +15,10 @@ Guildmasters utiliza cartas, tabuleiros e marcadores para representar os integra
 
 📑[Tabuleiro da Guilda](https://github.com/maykelsb/guildmasters/wiki/componentes.tabuleiro%E2%80%90da%E2%80%90guilda)
 
-📑[Cartas de Aventureiros](https://github.com/maykelsb/guildmasters/wiki/componente.cartas%E2%80%90de%E2%80%90aventureiros)
+📑[Cartas de Aventureiros](https://github.com/maykelsb/guildmasters/wiki/componentes.cartas%E2%80%90de%E2%80%90aventureiros)
 
+📑[Cartas de Contratos](https://github.com/maykelsb/guildmasters/wiki/componentes.cartas%E2%80%90de%E2%80%90contratos)
 
-
-### 2.3. Cartas de Contratos
-
-Os Contratos são cartas que representam os pedidos de ajuda vindos de todo o Reino. Eles estão divididos entre os Ranks I, II e III, com dificuldade incremental. Contratos de ranks superiores oferecem recompensas melhores.
-
-Cada carta apresenta:
-
-- **Nome:** Identifica a Missão.
-- **Requisitos:** Indicam os símbolos ou condições necessários para completá-la.
-- **Recompensa:** Indica os benefícios recebidos.
-- **[Outros elementos]:** [Sua função].
 
 ### 2.4. Dungeons e cartas de exploração
 
