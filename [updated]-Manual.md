@@ -13,24 +13,14 @@ Em **Guildmasters**, você é um obstinado mestre de guilda de aventureiros em b
 
 Guildmasters utiliza cartas, tabuleiros e marcadores para representar os integrantes das Guildas, suas atividades e o progresso dos jogadores.
 
-📑[Tabuleiro da Guilda](https://github.com/maykelsb/guildmasters/wiki/componentes.tabuleiro%E2%80%90da%E2%80%90guilda)
+📑[Tabuleiro da Guilda](https://github.com/maykelsb/guildmasters/wiki/2.1.componentes.tabuleiro%E2%80%90da%E2%80%90guilda)
 
 📑[Cartas de Aventureiros](https://github.com/maykelsb/guildmasters/wiki/componentes.cartas%E2%80%90de%E2%80%90aventureiros)
 
 📑[Cartas de Contratos](https://github.com/maykelsb/guildmasters/wiki/componentes.cartas%E2%80%90de%E2%80%90contratos)
 
+📑[Cartas de Masmorras](https://github.com/maykelsb/guildmasters/wiki/2.4.componentes.masmorras)
 
-### 2.4. Dungeons e cartas de exploração
-
-As Dungeons representam locais de exploração com condições e recompensas próprias.
-
-Cada carta ou elemento de Dungeon apresenta:
-
-- **Nome:** Identifica a Dungeon, quando aplicável.
-- **[Indicadores]:** [Sua função].
-- **[Recompensas]:** [Sua função].
-
-**[Confirmar a separação entre componentes de Dungeon e cartas do baralho Fate, caso ambos estejam presentes na versão do manual.]**
 
 ### 2.5. Infraestruturas
 
