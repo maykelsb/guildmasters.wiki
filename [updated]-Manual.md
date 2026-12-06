@@ -37,6 +37,17 @@ As cartas de Eventos e de Ameaças Globais apresentam situações que alteram as
 - **Marcadores:** Registram progresso, posse ou outras informações durante a partida.
 - **[Outros componentes]:** [Descreva brevemente a função de cada grupo].
 
+#### 2.4.3 Marcadores de Exploração
+São os marcadores de cada Guilda que indicam até qual Nível ela já desceu em uma Masmorra. Cada Guilda começa com dois marcadores.
+
+> **Contagem de componentes:**
+> - 8x Marcadores de Exploração (2x por Guilda).
+
+
+
+
+
+
 ## 3. Preparação da Partida
 
 Coloque as Missões disponíveis no tabuleiro, prepare a Taverna e distribua os componentes iniciais de cada Guilda.
