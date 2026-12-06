@@ -21,7 +21,7 @@ Guildmasters utiliza cartas, tabuleiros e marcadores para representar os integra
 
 📑[2.4 Cartas de Masmorras](https://github.com/maykelsb/guildmasters/wiki/2.4.comps.masmorras)
 
-📑[2.5 Cartas de Artefatos]()
+📑[2.5 Cartas de Artefatos](https://github.com/maykelsb/guildmasters/wiki/2.5-comps.cartas%E2%80%90de%E2%80%90artefatos)
 
 📑[2.6 Cartas de Ameaças Globais]()
 
