@@ -25,7 +25,15 @@ Guildmasters utiliza cartas, tabuleiros e marcadores para representar os integra
 
 📑[2.6 Cartas de Ameaças Globais]()
 
-📑[2.5 Tiles de Infraestrutura]()
+📑[2.7 Tiles de Infraestrutura]()
+
+📑[2.8 Marcadores e Outros]()
+
+📑[2.9 Tabuleiro de Contratos]()
+
+📑[2.10 Tabuleiro da Taverna & Rodadas]()
+
+📑[2.11 Tabuleiro de Infraestrutura, Masmorras & Ameaças Globais]()
 
 
 ### 2.5. Infraestruturas
